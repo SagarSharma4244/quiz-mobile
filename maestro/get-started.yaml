@@ -1,0 +1,21 @@
+# Flow: Get Started Screen
+# Tests the initial landing screen and navigation to the Topics screen.
+
+appId: com.anonymous.quiz-mobile
+---
+
+# Step 1: Launch the app fresh from the beginning
+- launchApp:
+    clearState: true
+
+# Step 2: Wait for the JS bundle to load then verify the CTA button
+- extendedWaitUntil:
+    visible: "Get Started"
+    timeout: 15000
+
+# Step 3: Tap the primary CTA button to proceed
+- tapOn: "Get Started"
+
+# Step 4: Confirm navigation landed on the Topics screen
+#         by checking for a known topic card label
+- assertVisible: "HTML"

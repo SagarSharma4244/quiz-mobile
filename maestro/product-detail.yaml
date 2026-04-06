@@ -1,0 +1,23 @@
+# Flow: Product Detail Screen
+# Tests product info visibility and Add To Basket CTA.
+
+appId: com.anonymous.quiz-mobile
+---
+
+# Step 1: Launch the app fresh
+- launchApp:
+    clearState: true
+
+# Step 2: Wait for the product name to appear
+- extendedWaitUntil:
+    visible: "Naturel Red Apple"
+    timeout: 15000
+
+# Step 3: Assert key content above the fold
+- assertVisible: "Naturel Red Apple"
+- assertVisible: "1kg, Price"
+- assertVisible: "$4.99"
+- assertVisible: "Add To Basket"
+
+# Step 4: Tap Add To Basket
+- tapOn: "Add To Basket"

@@ -1,0 +1,126 @@
+import { createConfig } from '@gluestack-ui/themed';
+import {
+  colors,
+  spacing,
+  radius,
+  fontFamily,
+  fontSize,
+  lineHeight,
+} from '@/theme';
+
+export const gluestackConfig = createConfig({
+  aliases: {},
+  tokens: {
+    colors: {
+      // Full palette from design tokens
+      primary:          colors.primary,
+      primaryDark:      colors.primaryDark,
+      primaryLight:     colors.primaryLight,
+      primarySurface:   colors.primarySurface,
+
+      secondary:        colors.secondary,
+      secondaryDark:    colors.secondaryDark,
+      secondaryLight:   colors.secondaryLight,
+      secondarySurface: colors.secondarySurface,
+
+      error:            colors.error,
+      errorLight:       colors.errorLight,
+      errorSurface:     colors.errorSurface,
+
+      warning:          colors.warning,
+      warningSurface:   colors.warningSurface,
+
+      accent:           colors.accent,
+      accentSurface:    colors.accentSurface,
+
+      neutral900:       colors.neutral900,
+      neutral800:       colors.neutral800,
+      neutral600:       colors.neutral600,
+      neutral400:       colors.neutral400,
+      neutral200:       colors.neutral200,
+      neutral100:       colors.neutral100,
+      neutral50:        colors.neutral50,
+      white:            colors.white,
+      black:            colors.black,
+      transparent:      colors.transparent,
+    },
+    space: {
+      '0':    spacing[0],
+      '0.5':  spacing[0.5],
+      '1':    spacing[1],
+      '2':    spacing[2],
+      '3':    spacing[3],
+      '4':    spacing[4],
+      '5':    spacing[5],
+      '6':    spacing[6],
+      '7':    spacing[7],
+      '8':    spacing[8],
+      '10':   spacing[10],
+      '12':   spacing[12],
+      '16':   spacing[16],
+      '20':   spacing[20],
+      xs:     spacing.xs,
+      sm:     spacing.sm,
+      md:     spacing.md,
+      lg:     spacing.lg,
+      xl:     spacing.xl,
+      xxl:    spacing.xxl,
+    },
+    radii: {
+      none: radius.none,
+      xs:   radius.xs,
+      sm:   radius.sm,
+      md:   radius.md,
+      lg:   radius.lg,
+      xl:   radius.xl,
+      xxl:  radius.xxl,
+      full: radius.full,
+    },
+    fonts: {
+      regular:       fontFamily.regular,
+      medium:        fontFamily.medium,
+      semiBold:      fontFamily.semiBold,
+      bold:          fontFamily.bold,
+      extraBold:     fontFamily.extraBold,
+      systemRegular: fontFamily.systemRegular,
+      systemBold:    fontFamily.systemBold,
+    },
+    fontSizes: {
+      h1:       fontSize.h1,
+      h2:       fontSize.h2,
+      h3:       fontSize.h3,
+      subtitle: fontSize.subtitle,
+      bodyLg:   fontSize.bodyLg,
+      body:     fontSize.body,
+      caption:  fontSize.caption,
+      overline: fontSize.overline,
+    },
+    lineHeights: {
+      h1:       lineHeight.h1,
+      h2:       lineHeight.h2,
+      h3:       lineHeight.h3,
+      subtitle: lineHeight.subtitle,
+      bodyLg:   lineHeight.bodyLg,
+      body:     lineHeight.body,
+      caption:  lineHeight.caption,
+      overline: lineHeight.overline,
+    },
+  },
+  themes: {
+    light: {
+      colors: {
+        // Semantic color aliases for the light theme
+        primary:    '$primary',
+        background: '$white',
+        text:       '$neutral900',
+        muted:      '$neutral600',
+        border:     '$neutral200',
+        error:      '$error',
+        warning:    '$warning',
+        accent:     '$accent',
+      },
+    },
+  },
+  globalStyle: {},
+});
+

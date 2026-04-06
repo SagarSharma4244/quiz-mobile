@@ -1,0 +1,12 @@
+# Master Flow: All Screens
+# Runs every individual flow in sequence to exercise the full user journey
+# from launch through topic selection.
+
+appId: com.anonymous.quiz-mobile
+---
+
+# Step 1: Run the Get Started screen flow
+- runFlow: get-started.yaml
+
+# Step 2: Run the Topics screen flow
+- runFlow: topics.yaml

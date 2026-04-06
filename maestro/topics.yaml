@@ -1,0 +1,31 @@
+# Flow: Topics Screen
+# Tests topic card rendering, single-topic selection, and the Continue CTA.
+
+appId: com.anonymous.quiz-mobile
+---
+
+# Step 1: Launch the app fresh from the beginning
+- launchApp:
+    clearState: true
+
+# Step 2: Navigate past the Get Started screen to reach Topics
+- extendedWaitUntil:
+    visible: "Get Started"
+    timeout: 15000
+- tapOn: "Get Started"
+
+# Step 3: Assert all expected topic cards are visible on screen
+- extendedWaitUntil:
+    visible: "HTML"
+    timeout: 10000
+- assertVisible: "JavaScript"
+- assertVisible: "React JS"
+
+# Step 4: Select the "JavaScript" topic card
+- tapOn: "JavaScript"
+
+# Step 5: Confirm the Continue button appears after a selection is made
+- assertVisible: "Continue"
+
+# Step 6: Tap Continue to proceed with the selected topic
+- tapOn: "Continue"
